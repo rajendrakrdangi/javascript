@@ -11,7 +11,8 @@ accountCity = "Mumbai"
 console.log(accountId);
 
 /*
-prefer not to use var and let, instead use const as much as possible.
+prefer not to use var 
+beacuse of issue in block scope and function scope
 */
 
 console.table([accountId, accountEmail, accountPassword, accountCity, accountState])
